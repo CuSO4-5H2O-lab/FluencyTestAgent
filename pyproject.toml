@@ -1,0 +1,30 @@
+[project]
+name = "fluencytestagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ffmpeg-python>=0.2.0",
+    "langchain>=1.4.3",
+    "langchain-openai>=1.6.7",
+    "langgraph>=1.2.12",
+    "openai>=3.26.0",
+    "opencv-python>=5.0.0.93",
+    "pytest>=9.1.1",
+    "python-dotenv>=1.2.4",
+    "scikit-image>=0.26.0",
+]
+
+[project.scripts]
+fluencytestagent = "fluencytestagent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

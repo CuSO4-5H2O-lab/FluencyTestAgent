@@ -1,0 +1,14 @@
+# 环境变量（含密钥）
+.env
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# 测试生成的中间视频
+data/*_gap.mp4
+data/*_cut.mp4
+data/*_hardcut.mp4
+data/*_dropped.mp4
