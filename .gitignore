@@ -7,10 +7,11 @@ __pycache__/
 .venv/
 .pytest_cache/
 
-# 测试生成的中间视频
+# IDE 配置
+.idea/
+
+# 测试生成的派生视频
 data/*_gap.mp4
 data/*_cut.mp4
 data/*_hardcut.mp4
-data/*_dropped.mp4.idea/
-.idea/
 data/*_dropped.mp4
