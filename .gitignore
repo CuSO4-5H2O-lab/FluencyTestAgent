@@ -12,3 +12,5 @@ data/*_gap.mp4
 data/*_cut.mp4
 data/*_hardcut.mp4
 data/*_dropped.mp4.idea/
+.idea/
+data/*_dropped.mp4
