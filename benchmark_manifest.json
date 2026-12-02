@@ -1,0 +1,170 @@
+{
+  "grouping": {
+    "30fps_baseline": "data/test1_30fps.mp4",
+    "60fps_baseline": "data/test7_normal_60fps.mp4"
+  },
+  "cases": [
+    {
+      "video_path": "data/real_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "PASS",
+      "expected_issues": [],
+      "slow_4k": true,
+      "note": "真实 4K HEVC 311Mbps 正常长片（159s）"
+    },
+    {
+      "video_path": "data/test1_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "PASS",
+      "expected_issues": [],
+      "note": "30fps 正常基线录像"
+    },
+    {
+      "video_path": "data/test1_cut.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "PASS",
+      "expected_issues": [],
+      "note": "删除 30~60 帧后重编码连续 PTS 的纯内容剪辑（无 PTS 断层与重复帧冻结，流畅度主链路不误报）"
+    },
+    {
+      "video_path": "data/test1_dropped.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "expected_issues": ["global_low_fps"],
+      "note": "全片 6fps 全局低帧率录像"
+    },
+    {
+      "video_path": "data/test1_gap.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "expected_issues": ["frame_drops", "pts_long_gaps"],
+      "note": "3.0s 处 2s PTS 大断帧"
+    },
+    {
+      "video_path": "data/test1_hardcut.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "PASS",
+      "expected_issues": [],
+      "note": "0-1s 与 5-6s 拼接的连续 PTS 硬切视频（流畅度主链路不误报为卡顿/冻结）"
+    },
+    {
+      "video_path": "data/test1_sustained.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "expected_issues": ["frame_drops"],
+      "note": "1.1s 处连续丢帧（原流 2.1s 另含时间戳乱序）"
+    },
+    {
+      "video_path": "data/test2_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "PASS",
+      "expected_issues": [],
+      "note": "内窥镜静置在支架上的真实录像（应过滤慢动/噪点零误报）"
+    },
+    {
+      "video_path": "data/test3_OoneFreeze_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "expected_issues": ["suspect_freezes"],
+      "note": "真实单段冻结（~20.2s-21.7s）"
+    },
+    {
+      "video_path": "data/test4_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "PASS",
+      "expected_issues": [],
+      "note": "真实 1080p 正常长片（423s）"
+    },
+    {
+      "video_path": "data/test5_TwoFreeze_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "expected_issues": ["suspect_freezes"],
+      "note": "真实两段冻结（~18.2s 与 ~74.2s）"
+    },
+    {
+      "video_path": "data/test6_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "PASS",
+      "expected_issues": [],
+      "slow_4k": true,
+      "note": "真实 4K HEVC 正常长片（555s）"
+    },
+    {
+      "video_path": "data/test7_normal_60fps.mp4",
+      "group": "60fps",
+      "baseline_video": "data/test7_normal_60fps.mp4",
+      "expected_verdict": "PASS",
+      "expected_issues": [],
+      "note": "60fps 正常基线录像"
+    },
+    {
+      "video_path": "data/test7_oneFreeze_60fps.mp4",
+      "group": "60fps",
+      "baseline_video": "data/test7_normal_60fps.mp4",
+      "expected_verdict": "FAIL",
+      "expected_issues": ["suspect_freezes"],
+      "note": "真实 60fps 单段冻结（~15.7s-20.1s）"
+    },
+    {
+      "video_path": "data/test8_mix_drop_freeze_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "expected_issues": ["frame_drops", "suspect_freezes"],
+      "note": "混合异常（前段 PTS 丢帧 + 后段画面冻结）"
+    },
+    {
+      "video_path": "data/test8_oneFreeze_30fps-.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "expected_issues": ["suspect_freezes"],
+      "note": "真实 30fps 单段冻结（~21.2s-27.0s）"
+    },
+    {
+      "video_path": "data/test8_progressive_stutter_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "expected_issues": ["progressive_stutters"],
+      "note": "亚阈值渐进卡顿（30->24fps，由鲁棒 CUSUM 检出）"
+    },
+    {
+      "video_path": "data/test8_static_review_30fps.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "REVIEW",
+      "expected_issues": ["suspect_freezes"],
+      "note": "极缓慢微漂移准静止边界样本（初筛命中疑似冻结，光流精验复核为 static_scene -> REVIEW）"
+    },
+    {
+      "video_path": "data/test8_single_frame.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "INCONCLUSIVE",
+      "expected_issues": ["errors"],
+      "note": "单帧极端文件（PTS 不足，禁止静默判 PASS）"
+    },
+    {
+      "video_path": "data/test8_truncated_broken.mp4",
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "expected_verdict": "INCONCLUSIVE",
+      "expected_issues": ["errors"],
+      "note": "截断损坏文件（缺 moov，禁止静默判 PASS）"
+    }
+  ]
+}

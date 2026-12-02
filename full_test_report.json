@@ -1,0 +1,1223 @@
+{
+  "mode": "no-llm",
+  "quick": false,
+  "workers": 4,
+  "grouping": {
+    "30fps_baseline": "data/test1_30fps.mp4",
+    "60fps_baseline": "data/test7_normal_60fps.mp4"
+  },
+  "total": 20,
+  "total_wall_sec": 190.4,
+  "baseline_wall_sec": 1389.81,
+  "verdict_counts": {
+    "PASS": 8,
+    "FAIL": 9,
+    "REVIEW": 1,
+    "INCONCLUSIVE": 2
+  },
+  "metrics": {
+    "total": 20,
+    "exact_matches": 20,
+    "exact_accuracy": 1.0,
+    "defect_tp": 9,
+    "defect_fp": 0,
+    "defect_fn": 0,
+    "defect_tn": 8,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "evaluations": [
+    {
+      "video_path": "data/real_30fps.mp4",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 89.52,
+      "baseline_elapsed_sec": 1389.01
+    },
+    {
+      "video_path": "data/test1_30fps.mp4",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 2.25,
+      "baseline_elapsed_sec": 15.98
+    },
+    {
+      "video_path": "data/test1_cut.mp4",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 2.17,
+      "baseline_elapsed_sec": 16.99
+    },
+    {
+      "video_path": "data/test1_dropped.mp4",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 2.04,
+      "baseline_elapsed_sec": 12.03
+    },
+    {
+      "video_path": "data/test1_gap.mp4",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 4.33,
+      "baseline_elapsed_sec": 44.88
+    },
+    {
+      "video_path": "data/test1_hardcut.mp4",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 1.13,
+      "baseline_elapsed_sec": 11.37
+    },
+    {
+      "video_path": "data/test1_sustained.mp4",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 5.92,
+      "baseline_elapsed_sec": 103.71
+    },
+    {
+      "video_path": "data/test2_30fps.mp4",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 2.02,
+      "baseline_elapsed_sec": 17.5
+    },
+    {
+      "video_path": "data/test3_OoneFreeze_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 12.98,
+      "baseline_elapsed_sec": 111.48
+    },
+    {
+      "video_path": "data/test4_30fps.mp4",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 78.99,
+      "baseline_elapsed_sec": 176.24
+    },
+    {
+      "video_path": "data/test5_TwoFreeze_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 52.78,
+      "baseline_elapsed_sec": 402.11
+    },
+    {
+      "video_path": "data/test6_30fps.mp4",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 172.08,
+      "baseline_elapsed_sec": 1067.59
+    },
+    {
+      "video_path": "data/test7_normal_60fps.mp4",
+      "expected_verdict": "PASS",
+      "actual_verdict": "PASS",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 6.35,
+      "baseline_elapsed_sec": 30.72
+    },
+    {
+      "video_path": "data/test7_oneFreeze_60fps.mp4",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 40.98,
+      "baseline_elapsed_sec": 229.93
+    },
+    {
+      "video_path": "data/test8_mix_drop_freeze_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 25.79,
+      "baseline_elapsed_sec": 162.68
+    },
+    {
+      "video_path": "data/test8_oneFreeze_30fps-.mp4",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 19.42,
+      "baseline_elapsed_sec": 219.13
+    },
+    {
+      "video_path": "data/test8_progressive_stutter_30fps.mp4",
+      "expected_verdict": "FAIL",
+      "actual_verdict": "FAIL",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 12.08,
+      "baseline_elapsed_sec": 93.78
+    },
+    {
+      "video_path": "data/test8_static_review_30fps.mp4",
+      "expected_verdict": "REVIEW",
+      "actual_verdict": "REVIEW",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 9.56,
+      "baseline_elapsed_sec": null
+    },
+    {
+      "video_path": "data/test8_single_frame.mp4",
+      "expected_verdict": "INCONCLUSIVE",
+      "actual_verdict": "INCONCLUSIVE",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 0.63,
+      "baseline_elapsed_sec": 1.22
+    },
+    {
+      "video_path": "data/test8_truncated_broken.mp4",
+      "expected_verdict": "INCONCLUSIVE",
+      "actual_verdict": "INCONCLUSIVE",
+      "verdict_match": true,
+      "missing_issues": [],
+      "elapsed_sec": 0.13,
+      "baseline_elapsed_sec": 0.29
+    }
+  ],
+  "results": [
+    {
+      "video_path": "data/real_30fps.mp4",
+      "verdict": "PASS",
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "fps": 30.006282722513088,
+        "duration": 159.166667,
+        "codec": "hevc",
+        "bit_rate": 311208307
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 89.52
+    },
+    {
+      "video_path": "data/test1_30fps.mp4",
+      "verdict": "PASS",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.131004366812228,
+        "duration": 7.633333,
+        "codec": "hevc",
+        "bit_rate": 9011165
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 2.25
+    },
+    {
+      "video_path": "data/test1_cut.mp4",
+      "verdict": "PASS",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "duration": 6.633008,
+        "codec": "h264",
+        "bit_rate": 38147006
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 2.17
+    },
+    {
+      "video_path": "data/test1_dropped.mp4",
+      "verdict": "FAIL",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 6.106194690265487,
+        "duration": 7.533008,
+        "codec": "h264",
+        "bit_rate": 15389123
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": true
+      },
+      "problems": [
+        "全局低帧率: 实测中位帧率 6.0fps（平均 6.0fps），低于期望帧率 30.0fps（最低允许 25.5fps）"
+      ],
+      "errors": [],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 2.04
+    },
+    {
+      "video_path": "data/test1_gap.mp4",
+      "verdict": "FAIL",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 22.207792207792206,
+        "duration": 7.7,
+        "codec": "h264",
+        "bit_rate": 29260679
+      },
+      "counts": {
+        "frame_drops": 1,
+        "stutter_segments": 1,
+        "pts_long_gaps": 1,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [
+        "丢帧: 1 处，时间点: 3.0s(间隔2.033s)",
+        "卡顿段: 1 段，3.0s-3.0s(含1次丢帧)",
+        "PTS长间隔(>=2s): 1 处，3.0s(间隔2.033s)"
+      ],
+      "errors": [],
+      "refine_windows": [
+        {
+          "window": [
+            2.5,
+            3.5
+          ],
+          "sources": [
+            "frame_drop"
+          ],
+          "drops": [],
+          "mean": 0.6709,
+          "mean_mae": 5.9187,
+          "near_dup_ratio": 0.0,
+          "freeze_verdict": null,
+          "flow_mean": 0.9498,
+          "flow_std": 0.188,
+          "flow_jumps": []
+        }
+      ],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 4.33
+    },
+    {
+      "video_path": "data/test1_hardcut.mp4",
+      "verdict": "PASS",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "duration": 2.0,
+        "codec": "h264",
+        "bit_rate": 39860964
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 1.13
+    },
+    {
+      "video_path": "data/test1_sustained.mp4",
+      "verdict": "FAIL",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "duration": 7.666016,
+        "codec": "h264",
+        "bit_rate": 38294674
+      },
+      "counts": {
+        "frame_drops": 1,
+        "stutter_segments": 1,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [
+        "丢帧: 1 处，时间点: 1.1s(间隔0.133s)",
+        "卡顿段: 1 段，1.1s-1.1s(含1次丢帧)"
+      ],
+      "errors": [],
+      "refine_windows": [
+        {
+          "window": [
+            0.6,
+            1.6
+          ],
+          "sources": [
+            "frame_drop"
+          ],
+          "drops": [],
+          "mean": 0.649,
+          "mean_mae": 6.1768,
+          "near_dup_ratio": 0.0,
+          "freeze_verdict": null,
+          "flow_mean": 1.0294,
+          "flow_std": 0.2198,
+          "flow_jumps": []
+        }
+      ],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 5.92
+    },
+    {
+      "video_path": "data/test2_30fps.mp4",
+      "verdict": "PASS",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.091463414634145,
+        "duration": 10.933333,
+        "codec": "hevc",
+        "bit_rate": 4445221
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 2.02
+    },
+    {
+      "video_path": "data/test3_OoneFreeze_30fps.mp4",
+      "verdict": "FAIL",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.028462998102466,
+        "duration": 35.133333,
+        "codec": "hevc",
+        "bit_rate": 4292462
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 1,
+        "global_low_fps": false
+      },
+      "problems": [
+        "疑似冻结(画面静止): 1 段，20.167s-21.667s(持续1.5s)"
+      ],
+      "errors": [],
+      "refine_windows": [
+        {
+          "window": [
+            20.167,
+            21.667
+          ],
+          "sources": [
+            "suspect_freeze"
+          ],
+          "drops": [],
+          "mean": 0.9971,
+          "mean_mae": 0.2875,
+          "near_dup_ratio": 0.7556,
+          "freeze_verdict": "confirmed_freeze",
+          "flow_mean": 0.0379,
+          "flow_std": 0.0586,
+          "flow_jumps": [
+            {
+              "time": 20.633,
+              "magnitude": 0.1621
+            },
+            {
+              "time": 20.833,
+              "magnitude": 0.1939
+            },
+            {
+              "time": 21.033,
+              "magnitude": 0.1822
+            },
+            {
+              "time": 21.433,
+              "magnitude": 0.1617
+            }
+          ]
+        }
+      ],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 12.98
+    },
+    {
+      "video_path": "data/test4_30fps.mp4",
+      "verdict": "PASS",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.002364066193852,
+        "duration": 423.0,
+        "codec": "hevc",
+        "bit_rate": 4114808
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 78.99
+    },
+    {
+      "video_path": "data/test5_TwoFreeze_30fps.mp4",
+      "verdict": "FAIL",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.009696186166774,
+        "duration": 103.133333,
+        "codec": "hevc",
+        "bit_rate": 4133461
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 2,
+        "global_low_fps": false
+      },
+      "problems": [
+        "疑似冻结(画面静止): 2 段，18.167s-23.667s(持续5.5s)；74.167s-82.5s(持续8.333s)"
+      ],
+      "errors": [],
+      "refine_windows": [
+        {
+          "window": [
+            18.167,
+            22.167
+          ],
+          "sources": [
+            "suspect_freeze"
+          ],
+          "drops": [],
+          "mean": 0.9983,
+          "mean_mae": 0.1608,
+          "near_dup_ratio": 0.875,
+          "freeze_verdict": "confirmed_freeze",
+          "flow_mean": 0.0236,
+          "flow_std": 0.0419,
+          "flow_jumps": [
+            {
+              "time": 18.333,
+              "magnitude": 0.1424
+            },
+            {
+              "time": 18.533,
+              "magnitude": 0.1566
+            },
+            {
+              "time": 18.933,
+              "magnitude": 0.1292
+            },
+            {
+              "time": 19.133,
+              "magnitude": 0.1283
+            },
+            {
+              "time": 19.433,
+              "magnitude": 0.1105
+            },
+            {
+              "time": 19.633,
+              "magnitude": 0.1134
+            },
+            {
+              "time": 19.733,
+              "magnitude": 0.1145
+            },
+            {
+              "time": 20.0,
+              "magnitude": 0.2536
+            }
+          ]
+        },
+        {
+          "window": [
+            74.167,
+            78.167
+          ],
+          "sources": [
+            "suspect_freeze"
+          ],
+          "drops": [],
+          "mean": 0.9983,
+          "mean_mae": 0.1616,
+          "near_dup_ratio": 0.85,
+          "freeze_verdict": "confirmed_freeze",
+          "flow_mean": 0.0254,
+          "flow_std": 0.0417,
+          "flow_jumps": [
+            {
+              "time": 74.233,
+              "magnitude": 0.1131
+            },
+            {
+              "time": 74.533,
+              "magnitude": 0.1573
+            },
+            {
+              "time": 74.833,
+              "magnitude": 0.1512
+            },
+            {
+              "time": 75.033,
+              "magnitude": 0.1437
+            },
+            {
+              "time": 75.333,
+              "magnitude": 0.1375
+            },
+            {
+              "time": 75.533,
+              "magnitude": 0.1291
+            },
+            {
+              "time": 75.633,
+              "magnitude": 0.1374
+            },
+            {
+              "time": 76.233,
+              "magnitude": 0.1104
+            }
+          ]
+        }
+      ],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 52.78
+    },
+    {
+      "video_path": "data/test6_30fps.mp4",
+      "verdict": "PASS",
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "fps": 30.001801693591975,
+        "duration": 555.033333,
+        "codec": "hevc",
+        "bit_rate": 15477043
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 172.08
+    },
+    {
+      "video_path": "data/test7_normal_60fps.mp4",
+      "verdict": "PASS",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 60.0,
+        "duration": 14.516667,
+        "codec": "h264",
+        "bit_rate": 16168647
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "60fps",
+      "baseline_video": "data/test7_normal_60fps.mp4",
+      "elapsed_sec": 6.35
+    },
+    {
+      "video_path": "data/test7_oneFreeze_60fps.mp4",
+      "verdict": "FAIL",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 60.03372681281619,
+        "duration": 29.65,
+        "codec": "h264",
+        "bit_rate": 15326568
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 1,
+        "global_low_fps": false
+      },
+      "problems": [
+        "疑似冻结(画面静止): 1 段，15.833s-20.0s(持续4.167s)"
+      ],
+      "errors": [],
+      "refine_windows": [
+        {
+          "window": [
+            15.833,
+            19.833
+          ],
+          "sources": [
+            "suspect_freeze"
+          ],
+          "drops": [],
+          "mean": 0.9998,
+          "mean_mae": 0.0195,
+          "near_dup_ratio": 0.9917,
+          "freeze_verdict": "confirmed_freeze",
+          "flow_mean": 0.0045,
+          "flow_std": 0.0159,
+          "flow_jumps": [
+            {
+              "time": 15.867,
+              "magnitude": 0.0964
+            },
+            {
+              "time": 15.883,
+              "magnitude": 0.1145
+            },
+            {
+              "time": 15.9,
+              "magnitude": 0.0881
+            },
+            {
+              "time": 16.067,
+              "magnitude": 0.0854
+            },
+            {
+              "time": 16.083,
+              "magnitude": 0.0642
+            },
+            {
+              "time": 16.1,
+              "magnitude": 0.0654
+            },
+            {
+              "time": 16.283,
+              "magnitude": 0.0769
+            },
+            {
+              "time": 16.3,
+              "magnitude": 0.0409
+            },
+            {
+              "time": 16.317,
+              "magnitude": 0.0601
+            },
+            {
+              "time": 16.5,
+              "magnitude": 0.0545
+            },
+            {
+              "time": 16.517,
+              "magnitude": 0.0496
+            }
+          ]
+        }
+      ],
+      "reasoning": null,
+      "group": "60fps",
+      "baseline_video": "data/test7_normal_60fps.mp4",
+      "elapsed_sec": 40.98
+    },
+    {
+      "video_path": "data/test8_mix_drop_freeze_30fps.mp4",
+      "verdict": "FAIL",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 29.044776119402986,
+        "duration": 33.5,
+        "codec": "h264",
+        "bit_rate": 35319516
+      },
+      "counts": {
+        "frame_drops": 2,
+        "stutter_segments": 2,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 1,
+        "global_low_fps": false
+      },
+      "problems": [
+        "丢帧: 2 处，时间点: 4.433s(间隔0.467s)；10.633s(间隔0.667s)",
+        "卡顿段: 2 段，4.433s-4.433s(含1次丢帧)；10.633s-10.633s(含1次丢帧)",
+        "疑似冻结(画面静止): 1 段，21.233s-26.9s(持续5.667s)"
+      ],
+      "errors": [],
+      "refine_windows": [
+        {
+          "window": [
+            3.933,
+            4.933
+          ],
+          "sources": [
+            "frame_drop"
+          ],
+          "drops": [
+            {
+              "time": 4.433,
+              "ssim": 0.4499,
+              "mae": 29.8297
+            },
+            {
+              "time": 4.7,
+              "ssim": 0.4596,
+              "mae": 16.7398
+            }
+          ],
+          "mean": 0.5581,
+          "mean_mae": 14.3643,
+          "near_dup_ratio": 0.0,
+          "freeze_verdict": null,
+          "flow_mean": 11.198,
+          "flow_std": 10.2559,
+          "flow_jumps": [
+            {
+              "time": 4.433,
+              "magnitude": 50.5705
+            }
+          ]
+        },
+        {
+          "window": [
+            10.133,
+            11.133
+          ],
+          "sources": [
+            "frame_drop"
+          ],
+          "drops": [],
+          "mean": 0.7598,
+          "mean_mae": 5.3903,
+          "near_dup_ratio": 0.0,
+          "freeze_verdict": null,
+          "flow_mean": 4.9643,
+          "flow_std": 1.8838,
+          "flow_jumps": []
+        },
+        {
+          "window": [
+            21.233,
+            25.233
+          ],
+          "sources": [
+            "suspect_freeze"
+          ],
+          "drops": [],
+          "mean": 0.9996,
+          "mean_mae": 0.077,
+          "near_dup_ratio": 0.975,
+          "freeze_verdict": "confirmed_freeze",
+          "flow_mean": 0.015,
+          "flow_std": 0.0195,
+          "flow_jumps": [
+            {
+              "time": 21.267,
+              "magnitude": 0.0929
+            },
+            {
+              "time": 21.3,
+              "magnitude": 0.0942
+            },
+            {
+              "time": 21.533,
+              "magnitude": 0.0686
+            },
+            {
+              "time": 21.567,
+              "magnitude": 0.0938
+            },
+            {
+              "time": 21.6,
+              "magnitude": 0.0592
+            },
+            {
+              "time": 21.867,
+              "magnitude": 0.0578
+            }
+          ]
+        }
+      ],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 25.79
+    },
+    {
+      "video_path": "data/test8_oneFreeze_30fps-.mp4",
+      "verdict": "FAIL",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.029880478087648,
+        "duration": 33.466667,
+        "codec": "h264",
+        "bit_rate": 11473906
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 1,
+        "global_low_fps": false
+      },
+      "problems": [
+        "疑似冻结(画面静止): 1 段，21.167s-27.0s(持续5.833s)"
+      ],
+      "errors": [],
+      "refine_windows": [
+        {
+          "window": [
+            21.167,
+            25.167
+          ],
+          "sources": [
+            "suspect_freeze"
+          ],
+          "drops": [],
+          "mean": 0.9993,
+          "mean_mae": 0.0747,
+          "near_dup_ratio": 0.9333,
+          "freeze_verdict": "confirmed_freeze",
+          "flow_mean": 0.0114,
+          "flow_std": 0.0308,
+          "flow_jumps": [
+            {
+              "time": 21.233,
+              "magnitude": 0.2321
+            },
+            {
+              "time": 21.267,
+              "magnitude": 0.0998
+            },
+            {
+              "time": 21.3,
+              "magnitude": 0.1188
+            },
+            {
+              "time": 21.533,
+              "magnitude": 0.0935
+            },
+            {
+              "time": 21.567,
+              "magnitude": 0.0966
+            },
+            {
+              "time": 21.6,
+              "magnitude": 0.0781
+            },
+            {
+              "time": 21.867,
+              "magnitude": 0.0774
+            }
+          ]
+        }
+      ],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 19.42
+    },
+    {
+      "video_path": "data/test8_progressive_stutter_30fps.mp4",
+      "verdict": "FAIL",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 28.501664816870143,
+        "duration": 15.016667,
+        "codec": "h264",
+        "bit_rate": 41587247
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 1,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [
+        "轻度/渐进式卡顿(CUSUM): 1 段，5.0s-8.75s(持续3.75s, 有效帧率约24.0fps)"
+      ],
+      "errors": [],
+      "refine_windows": [
+        {
+          "window": [
+            5.0,
+            8.75
+          ],
+          "sources": [
+            "progressive_stutter"
+          ],
+          "drops": [
+            {
+              "time": 5.5,
+              "ssim": 0.4059,
+              "mae": 18.4312
+            },
+            {
+              "time": 5.542,
+              "ssim": 0.4023,
+              "mae": 19.0638
+            }
+          ],
+          "mean": 0.555,
+          "mean_mae": 13.3049,
+          "near_dup_ratio": 0.0,
+          "freeze_verdict": null,
+          "flow_mean": 11.0613,
+          "flow_std": 4.1107,
+          "flow_jumps": [
+            {
+              "time": 6.667,
+              "magnitude": 2.1115
+            },
+            {
+              "time": 6.708,
+              "magnitude": 1.7053
+            },
+            {
+              "time": 6.75,
+              "magnitude": 2.7071
+            }
+          ]
+        }
+      ],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 12.08
+    },
+    {
+      "video_path": "data/test8_static_review_30fps.mp4",
+      "verdict": "REVIEW",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "duration": 3.0,
+        "codec": "h264",
+        "bit_rate": 5178141
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 1,
+        "global_low_fps": false
+      },
+      "problems": [
+        "疑似冻结(画面静止): 1 段，0.167s-2.833s(持续2.666s)"
+      ],
+      "errors": [],
+      "refine_windows": [
+        {
+          "window": [
+            0.167,
+            2.833
+          ],
+          "sources": [
+            "suspect_freeze"
+          ],
+          "drops": [],
+          "mean": 0.9977,
+          "mean_mae": 0.3403,
+          "near_dup_ratio": 1.0,
+          "freeze_verdict": "static_scene",
+          "flow_mean": 0.2042,
+          "flow_std": 0.0438,
+          "flow_jumps": [
+            {
+              "time": 1.267,
+              "magnitude": 0.1065
+            },
+            {
+              "time": 2.1,
+              "magnitude": 0.1098
+            }
+          ]
+        }
+      ],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 9.56
+    },
+    {
+      "video_path": "data/test8_single_frame.mp4",
+      "verdict": "INCONCLUSIVE",
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "duration": 0.033333,
+        "codec": "h264",
+        "bit_rate": 127878720
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [
+        "PTS 分析失败: PTS 列表不足"
+      ],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 0.63
+    },
+    {
+      "video_path": "data/test8_truncated_broken.mp4",
+      "verdict": "INCONCLUSIVE",
+      "metadata": {
+        "error": "元数据探测失败: ffprobe 失败: [mov,mp4,m4a,3gp,3g2,mj2 @ 0000028ed27aef00] moov atom not found\ndata/test8_truncated_broken.mp4: Invalid data found when processing input\n"
+      },
+      "counts": {
+        "frame_drops": 0,
+        "stutter_segments": 0,
+        "pts_long_gaps": 0,
+        "progressive_stutters": 0,
+        "suspect_freezes": 0,
+        "global_low_fps": false
+      },
+      "problems": [],
+      "errors": [
+        "元数据探测失败: ffprobe 失败: [mov,mp4,m4a,3gp,3g2,mj2 @ 0000028ed27aef00] moov atom not found\ndata/test8_truncated_broken.mp4: Invalid data found when processing input\n"
+      ],
+      "refine_windows": [],
+      "reasoning": null,
+      "group": "30fps",
+      "baseline_video": "data/test1_30fps.mp4",
+      "elapsed_sec": 0.13
+    }
+  ]
+}

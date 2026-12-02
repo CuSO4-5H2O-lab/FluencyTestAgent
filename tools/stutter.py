@@ -2,12 +2,17 @@
 from tools.frame_drop import detect_frame_drop
 
 
-def detect_stutter(video_path: str, window: float = 1.0) -> dict:
+def detect_stutter(
+    video_path: str,
+    window: float = 1.0,
+    drops: dict | None = None,
+) -> dict:
     """粗筛卡顿：基于丢帧密度，把连续的丢帧聚合成时间段。
 
     Args:
         video_path: 视频路径。
         window: 相邻丢帧间隔小于该值（秒）就归入同一段。
+        drops: 可选，复用已计算好的 detect_frame_drop 结果，避免重复调用 ffprobe。
 
     Returns:
         {
@@ -18,7 +23,8 @@ def detect_stutter(video_path: str, window: float = 1.0) -> dict:
             "total_segments": int,
         }
     """
-    drops = detect_frame_drop(video_path)
+    if drops is None:
+        drops = detect_frame_drop(video_path)
 
     if drops["count"] == 0:
         return {"segments": [], "total_segments": 0}
@@ -53,12 +59,17 @@ def detect_stutter(video_path: str, window: float = 1.0) -> dict:
     return {"segments": segments, "total_segments": len(segments)}
 
 
-def detect_freeze(video_path: str, threshold: float = 2.0) -> dict:
-    """检测画面冻结：相邻帧间隔过大（超过 threshold 秒）视为冻结。
+def detect_freeze(
+    video_path: str,
+    threshold: float = 2.0,
+    drops: dict | None = None,
+) -> dict:
+    """检测 PTS 长间隔：相邻帧间隔过大（超过 threshold 秒）视为长时断帧。
 
-    注意：这是基于 PTS 的粗筛。真正的 freeze 需要逐帧像素比对，
-    在 optical_flow / ssim_diff 里做深度验证。
+    注意：这是基于 PTS 的粗筛。真正的画面内容冻结需要逐帧像素比对，
+    在 ssim_screening / optical_flow / ssim_diff 里做验证。
     """
-    drops = detect_frame_drop(video_path)
+    if drops is None:
+        drops = detect_frame_drop(video_path)
     freezes = [f for f in drops["frames"] if f["interval"] >= threshold]
     return {"freezes": freezes, "count": len(freezes)}
